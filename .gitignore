@@ -1,0 +1,7 @@
+# Node / general
+node_modules/
+.env
+*.env
+
+# Project-specific secrets
+backend/config/config.env
